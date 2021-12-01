@@ -1,5 +1,3 @@
-Welcome to the HCI-Sensory-Extension wiki!
-
 # HCI-Sensory-Extension
 * Stay up to date in the state-of-the-art in human computer interfaces
 * Make the sensory experience of digital reality indistinguishable from reality
